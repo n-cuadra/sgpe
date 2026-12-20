@@ -9,7 +9,7 @@ where $\nabla^2$ is the angular Laplacian on the unit sphere and $\omega$ is a r
 Lengths are in units of the radius $R$, energies in $\hbar^2/(mR^2)$ and times in $mR^2/\hbar$.
  
 - Real and imaginary time evolution (split-step, optional dissipation, adaptive filter against aliasing)
-- Stationary states with the Newton-Raphson method (matrix-free Jacobian, LGMRES)
+- Stationary states with the Newton-Kantorovich method (matrix-free Jacobian, LGMRES)
 - Vortex dipole initial states, vortex core tracking
 - Particle number, angular momentum, energies, plotting
  
